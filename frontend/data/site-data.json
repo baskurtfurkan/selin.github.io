@@ -1,0 +1,42 @@
+{
+  "profile": {
+    "fullName": "Gülçin Selin Uysal",
+    "title": "Psikolojik Danışman & Rehber Öğretmen",
+    "description": "Bireysel gelişim yolculuğunuzda size rehberlik etmek için buradayım",
+    "email": "gulcin.selin.uysal@email.com",
+    "phone": "+90 (555) 123 45 67",
+    "address": "İstanbul, Türkiye\nOnline danışmanlık da mevcuttur",
+    "workingHours": "Pazartesi - Cuma: 09:00 - 18:00\nCumartesi: 10:00 - 16:00",
+    "education": "Psikolojik Danışmanlık ve Rehberlik Lisans\nYüksek Lisans - Psikoloji"
+  },
+  "about": {
+    "aboutText": "Merhaba, ben Gülçin Selin Uysal. Psikolojik Danışmanlık ve Rehberlik alanında uzmanlaşmış bir profesyonel olarak, bireylerin yaşam kalitelerini artırmalarına yardımcı olmak için çalışıyorum.\n\nYılların deneyimi ile edindiğim bilgi ve becerilerimi, danışanlarımın kişisel gelişim süreçlerinde onlara destek olmak için kullanıyorum. Her bireyin kendine özgü bir hikayesi olduğuna inanıyor ve bu hikayeyi anlamaya odaklanıyorum.",
+    "expertise": "• Bireysel Psikolojik Danışmanlık\n• Stres ve Kaygı Yönetimi\n• Kişisel Gelişim\n• Eğitim Danışmanlığı\n• Aile Danışmanlığı"
+  },
+  "contact": {
+    "email": "gulcin.selin.uysal@email.com",
+    "phone": "+90 (555) 123 45 67",
+    "address": "İstanbul, Türkiye\nOnline danışmanlık da mevcuttur",
+    "hours": "Pazartesi - Cuma: 09:00 - 18:00\nCumartesi: 10:00 - 16:00"
+  },
+  "services": [
+    {
+      "id": 1,
+      "title": "Bireysel Danışmanlık",
+      "description": "Kişisel sorunlarınızı çözmek ve yaşam kalitenizi artırmak için birebir destek",
+      "icon": "🧠"
+    },
+    {
+      "id": 2,
+      "title": "Aile Danışmanlığı",
+      "description": "Aile içi iletişimi güçlendirmek ve sorunları çözmek için profesyonel rehberlik",
+      "icon": "👨‍👩‍👧‍👦"
+    },
+    {
+      "id": 3,
+      "title": "Eğitim Danışmanlığı",
+      "description": "Akademik başarı ve kariyer planlama konularında uzman desteği",
+      "icon": "📚"
+    }
+  ]
+}
